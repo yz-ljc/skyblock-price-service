@@ -1,4 +1,4 @@
-# SkyBlock Price Service
+# SkyBlock Price Service (AI Generated Project)
 
 独立 Rust 项目与独立 Git 仓库。只使用 Hypixel 官方物品、Bazaar、拍卖 API；
 不依赖外层 Java 项目的源码、构建产物或第三方价格服务。Java 后端只需调用查询 API，
